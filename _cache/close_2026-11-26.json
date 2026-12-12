@@ -1,0 +1,21 @@
+{
+ "date": "2026-11-26",
+ "prev_date": "2026-11-25",
+ "snapshot_at": "2026-11-26 21:33:00",
+ "metrics": {
+  "up": 1766,
+  "down": 3641,
+  "flat": 172,
+  "total": 5579,
+  "red_pct": 31.65,
+  "ratio": 0.485,
+  "trin_amt": 0.428,
+  "trin_vol": 0.419,
+  "up_amt_yi": 6955.1,
+  "dn_amt_yi": 6132.5,
+  "amt_all_yi": 13258.5,
+  "suspended": 1
+ },
+ "partial": true,
+ "note": "仅含红盘率/TRIN 所需字段；未抓涨停池、行业宽度等，其余板块留空。"
+}

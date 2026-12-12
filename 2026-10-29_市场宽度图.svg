@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" font-family="PingFang SC,Microsoft YaHei,sans-serif">
+<rect width="960" height="460" fill="#ffffff"/>
+<line x1="60" y1="398.0" x2="894" y2="398.0" stroke="#f0e6e4"/>
+<text x="52" y="402.0" font-size="11" fill="#d0342c" text-anchor="end">0%</text>
+<line x1="60" y1="326.0" x2="894" y2="326.0" stroke="#f0e6e4"/>
+<text x="52" y="330.0" font-size="11" fill="#d0342c" text-anchor="end">20%</text>
+<line x1="60" y1="254.0" x2="894" y2="254.0" stroke="#f0e6e4"/>
+<text x="52" y="258.0" font-size="11" fill="#d0342c" text-anchor="end">40%</text>
+<line x1="60" y1="182.0" x2="894" y2="182.0" stroke="#f0e6e4"/>
+<text x="52" y="186.0" font-size="11" fill="#d0342c" text-anchor="end">60%</text>
+<line x1="60" y1="110.0" x2="894" y2="110.0" stroke="#f0e6e4"/>
+<text x="52" y="114.0" font-size="11" fill="#d0342c" text-anchor="end">80%</text>
+<line x1="60" y1="38.0" x2="894" y2="38.0" stroke="#f0e6e4"/>
+<text x="52" y="42.0" font-size="11" fill="#d0342c" text-anchor="end">100%</text>
+<text x="902" y="402.0" font-size="11" fill="#2b6cb0" text-anchor="start">0.43</text>
+<text x="902" y="312.0" font-size="11" fill="#2b6cb0" text-anchor="start">0.59</text>
+<text x="902" y="222.0" font-size="11" fill="#2b6cb0" text-anchor="start">0.76</text>
+<text x="902" y="132.0" font-size="11" fill="#2b6cb0" text-anchor="start">0.92</text>
+<text x="902" y="42.0" font-size="11" fill="#2b6cb0" text-anchor="start">1.09</text>
+<line x1="60" y1="85.6" x2="894" y2="85.6" stroke="#2b6cb0" stroke-dasharray="5 4" stroke-width="1"/>
+<text x="66" y="80.6" font-size="10" fill="#2b6cb0">TRIN=1</text>
+<text x="101.7" y="392.0" font-size="10" fill="#c0c0c0" text-anchor="middle">缺</text>
+<text x="101.7" y="416" font-size="10" fill="#666" text-anchor="middle">10-16</text>
+<text x="185.1" y="392.0" font-size="10" fill="#c0c0c0" text-anchor="middle">缺</text>
+<text x="185.1" y="416" font-size="10" fill="#666" text-anchor="middle">10-19</text>
+<text x="268.5" y="392.0" font-size="10" fill="#c0c0c0" text-anchor="middle">缺</text>
+<text x="268.5" y="416" font-size="10" fill="#666" text-anchor="middle">10-20</text>
+<text x="351.9" y="392.0" font-size="10" fill="#c0c0c0" text-anchor="middle">缺</text>
+<text x="351.9" y="416" font-size="10" fill="#666" text-anchor="middle">10-21</text>
+<text x="435.3" y="392.0" font-size="10" fill="#c0c0c0" text-anchor="middle">缺</text>
+<text x="435.3" y="416" font-size="10" fill="#666" text-anchor="middle">10-22</text>
+<text x="518.7" y="392.0" font-size="10" fill="#c0c0c0" text-anchor="middle">缺</text>
+<text x="518.7" y="416" font-size="10" fill="#666" text-anchor="middle">10-23</text>
+<text x="602.1" y="392.0" font-size="10" fill="#c0c0c0" text-anchor="middle">缺</text>
+<text x="602.1" y="416" font-size="10" fill="#666" text-anchor="middle">10-26</text>
+<text x="685.5" y="392.0" font-size="10" fill="#c0c0c0" text-anchor="middle">缺</text>
+<text x="685.5" y="416" font-size="10" fill="#666" text-anchor="middle">10-27</text>
+<rect x="747.2" y="129.6" width="43.4" height="268.4" fill="#d0342c" rx="2"/>
+<text x="768.9" y="390.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">74.5</text>
+<text x="768.9" y="416" font-size="10" fill="#666" text-anchor="middle">10-28</text>
+<rect x="830.6" y="347.6" width="43.4" height="50.4" fill="#d0342c" rx="2"/>
+<text x="852.3" y="390.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">14.0</text>
+<text x="852.3" y="416" font-size="10" fill="#666" text-anchor="middle">10-29</text>
+<polyline points="768.9,141.5 852.3,350.4" fill="none" stroke="#2b6cb0" stroke-width="2.2"/>
+<circle cx="768.9" cy="141.5" r="4" fill="#2b6cb0"/>
+<text x="800.6" y="146.5" font-size="14" fill="#2b6cb0" text-anchor="start" font-weight="700">0.90</text>
+<circle cx="852.3" cy="350.4" r="4" fill="#2b6cb0"/>
+<text x="820.6" y="355.4" font-size="14" fill="#2b6cb0" text-anchor="end" font-weight="700">0.52</text>
+<line x1="60" y1="398" x2="894" y2="398" stroke="#999"/>
+<line x1="60" y1="38" x2="60" y2="398" stroke="#999"/>
+<line x1="894" y1="38" x2="894" y2="398" stroke="#999"/>
+<rect x="60" y="10" width="13" height="13" fill="#d0342c" rx="2"/><text x="78" y="21" font-size="12" fill="#444">红盘率（左轴，%）</text>
+<line x1="210" y1="16" x2="232" y2="16" stroke="#2b6cb0" stroke-width="2.2"/><text x="238" y="21" font-size="12" fill="#444">TRIN（右轴）</text>
+</svg>

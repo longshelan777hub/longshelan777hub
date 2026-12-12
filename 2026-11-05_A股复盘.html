@@ -1,0 +1,344 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026-11-05 A股复盘</title>
+<style>
+:root{--red:#d0342c;--green:#1ba784;--amber:#d98a24;--blue:#2b6cb0;--ink:#222;--muted:#6b7280}
+body{margin:0;background:#f4f2ee;color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.75}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 20px 60px}
+.card{background:#fff;border-radius:14px;padding:22px 24px;margin:16px 0;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+h1{font-size:26px;margin:6px 0 4px}
+h1 .tag{font-size:11px;background:#eef4fb;color:var(--blue);padding:2px 8px;border-radius:99px;vertical-align:middle;margin-left:8px}
+h2{font-size:17px;margin:0 0 12px;padding-left:10px;border-left:4px solid var(--blue)}
+.sub{color:var(--muted);font-size:12.5px;margin:0}
+.concl{font-size:15px;background:#fffaf2;border:1px solid #f3e3c8;border-radius:12px;padding:16px 18px}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:14px 0}
+.k{background:#fff;border-radius:10px;padding:12px 14px;border-top:3px solid #ccc}
+.k .lb{font-size:11px;color:var(--muted)} .k .vl{font-size:23px;font-weight:700;margin:2px 0}
+.k .sb{font-size:10.5px;color:#555}
+.a{border-color:var(--amber)} .b{border-color:var(--blue)} .r{border-color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th,td{padding:7px 9px;border-bottom:1px solid #eee;text-align:left}
+th{background:#faf8f4;font-weight:600;font-size:12px;color:#444}
+td.up{color:var(--red)} td.down{color:var(--green)} td.amber{color:var(--amber)} td.blue{color:var(--blue)}
+.note{font-size:12.5px;color:var(--muted);background:#fafafa;border-left:3px solid #ddd;padding:8px 12px;border-radius:4px}
+.chart{overflow-x:auto} .chart svg{max-width:100%;height:auto}
+ul{margin:8px 0 8px 18px} li{margin:4px 0}
+.warn{color:#9a5b00}
+@media(max-width:760px){.kpis{grid-template-columns:repeat(2,1fr)}h1{font-size:21px}}
+</style></head><body><div class="wrap">
+<h1>2026-11-05 A股复盘<span class='tag'>TRIN 主口径=成交额</span></h1>
+<p class='sub'>周四 · 收盘截面 · 有效样本 5572 只（沪深 5218 + 北交所 354，停牌 5 只已剔除）　｜　数据全部脚本实算，暂未确认项不估算</p>
+<div class='card'><h2>一、结论</h2><div class='concl'>今日（2026-11-05）是典型的<b>“指数温和、个股普涨”的强宽度日</b>：中证1000 +2.12%、北证50 +1.79% 领涨，沪深300 仅 +0.29%、上证 +0.10%；全A 上涨 <b>4868</b> 家、下跌 <b>625</b> 家，红盘率 <b style='color:#d98a24'>87.37%</b>（昨 83.68%），TRIN 成交额口径 <b style='color:#2b6cb0'>2.625</b>（昨 1.014），涨停 <b>84</b> 家、跌停 <b>0</b> 家。结构上成长制造（光伏设备、包装印刷、专业服务、风电设备、橡胶 红盘率 100%）全面走强，资源金融（煤炭开采 19.2%、油气开采 20.0%、银行 21.4%、铁路公路 33.3%、航运港口 34.3%）逆势走弱。两市主力净流入 <b>+85.39 亿</b>，但结构是超大单 +85.15 亿、中单 -168.10 亿，呈“机构大单买、中户卖”；成交额 <b>21188.8 亿</b>，较昨日 +4.0%、较近 6 日均值 +22.4%，为区间最高。</div><p>宽度极强主要来自中小盘扩散，而非权重拉动：银行、煤炭、券商等权重方向下跌，压制上证与沪深300，中证1000、北证50 与创业板相对占优。量能同步放大，但 TRIN 2.625 表明“上涨家数占比”远高于“上涨股成交额占比”（上涨股成交额 15847.1 亿 vs 下跌股 5341.7 亿），即资金在上涨方向上的单票集中度有限，属于<b>广度强、单票资金密度偏弱</b>的普涨。涨停 84 家、跌停 0 家、炸板率 36.4%，最高连板仅 4 板，情绪是“扩散型修复”而非高位接力；Top10 成交额占比仅 7.75%，同样印证资金分散。</p><p>资金特征上还有一层背离：成交额前十中有 5 只下跌，且多为前期强势的算力/光模块高位股——中际旭创 -7.51%、新易盛 -5.54%、长鑫科技 -3.54%、东山精密 -5.54%；相对强势的是宁德时代 +4.42%、阳光电源 +4.89%、中微公司 +5.83%、北方华创 +4.76%。即<b>高位抱团松动、资金向中低位成长扩散</b>，这也解释了为何指数涨幅温和而个股宽度极高。</p></div>
+<div class='kpis'>
+<div class='k a'><div class='lb'>红盘率</div><div class='vl' style='color:#d98a24'>87.37%</div><div class='sb'>▲ 3.69pp｜昨 83.68%</div></div>
+<div class='k b'><div class='lb'>TRIN 成交额口径</div><div class='vl' style='color:#2b6cb0'>2.625</div><div class='sb'>昨 1.014（▲ 1.611）</div></div>
+<div class='k'><div class='lb'>上涨 / 下跌</div><div class='vl'>4868 / 625</div><div class='sb'>平盘 79｜家数比 7.79</div></div>
+<div class='k r'><div class='lb'>涨停 / 跌停</div><div class='vl'>84 / 0</div><div class='sb'>一字板 7｜炸板 48</div></div>
+<div class='k'><div class='lb'>全A成交额</div><div class='vl'>21188.8</div><div class='sb'>亿元｜昨 20376.9（▲ 811.9）</div></div>
+</div>
+<div class='card'><h2>二、指数表现</h2>
+<table class=''><thead><tr><th>指数</th><th>收盘</th><th>涨跌幅</th><th>成交额（亿）</th></tr></thead><tbody><tr><td>中证1000</td><td>6650.14</td><td>+2.12%</td><td>4196.6</td></tr><tr><td>北证50</td><td>910.07</td><td>+1.79%</td><td>173.7</td></tr><tr><td>科创50</td><td>1286.68</td><td>+1.68%</td><td>1172.6</td></tr><tr><td>深证成指</td><td>11471.09</td><td>+1.19%</td><td>11382.4</td></tr><tr><td>创业板指</td><td>2566.80</td><td>+0.87%</td><td>5761.1</td></tr><tr><td>沪深300</td><td>4113.41</td><td>+0.29%</td><td>6220.9</td></tr><tr><td>上证指数</td><td>3689.91</td><td>+0.10%</td><td>9797.1</td></tr></tbody></table>
+<div class='note'>成交额为腾讯指数口径（上证 9797.1 亿 + 深证成指 11382.4 亿 ≈ 全A 21179.5 亿，与逐股实算 21188.8 亿差 9.3 亿，属口径/时点误差）。</div></div>
+<div class='card'><h2>三、市场宽度</h2>
+<table class=''><thead><tr><th>指标</th><th>2026-11-05</th><th>2026-11-04</th><th>变化</th></tr></thead><tbody><tr><td>上涨 / 下跌 / 平盘</td><td>4868 / 625 / 79</td><td>4667 / 778 / 132</td><td>上涨 +201，下跌 -153</td></tr><tr><td>红盘率</td><td>87.37%</td><td>83.68%</td><td>▲ 3.69pp</td></tr><tr><td>TRIN（成交额口径·主）</td><td>2.625</td><td>1.014</td><td>▲ 1.611</td></tr><tr><td>TRIN（成交量口径·副）</td><td>2.192</td><td>暂未确认</td><td>历史库无量口径记录</td></tr><tr><td>涨跌家数比</td><td>7.79</td><td>6.00</td><td>▲ 1.79</td></tr><tr><td>涨停 / 跌停</td><td>84 / 0</td><td>118 / 10</td><td>涨停 -34，跌停 -10</td></tr><tr><td>全A成交额</td><td>21188.8 亿</td><td>20376.9 亿</td><td>+811.9 亿（+3.98%）</td></tr></tbody></table>
+<p style='font-size:13px;color:#555'>今日 0~3% 区间 3156 家，占 56.6%；≥7% 264 家，≤-7% 仅 17 家，分布极度右偏。涨跌幅分布与涨跌家数自洽（合计 5572 家）。</p>
+<table class=''><thead><tr><th>区间</th><th>家数</th><th>占比</th></tr></thead><tbody><tr><td>≤-7%</td><td>17</td><td>0.3%</td></tr><tr><td>(-7,-5]</td><td>27</td><td>0.5%</td></tr><tr><td>(-5,-3]</td><td>50</td><td>0.9%</td></tr><tr><td>(-3,0)</td><td>531</td><td>9.5%</td></tr><tr><td>0（平盘）</td><td>79</td><td>1.4%</td></tr><tr><td>(0,3]</td><td>3156</td><td>56.6%</td></tr><tr><td>(3,5]</td><td>1120</td><td>20.1%</td></tr><tr><td>(5,7]</td><td>328</td><td>5.9%</td></tr><tr><td>≥7%</td><td>264</td><td>4.7%</td></tr></tbody></table>
+</div>
+<div class='card'><h2>四、量能</h2><p style='font-size:13.5px'>全A成交额 <b>21188.8 亿</b>，较昨日 20376.9 亿增加 <b>▲ 811.9亿</b>（+3.98%）；较近 6 个有额口径记录日均值 17307.2 亿高 <b>+22.4%</b>，并高于此前区间高点 20376.9 亿，为区间最高量。量价配合为“放量普涨”，但需注意放量主要来自中小盘扩散。</p></div>
+<div class='card'><h2>五、板块结构：成长制造强、资源金融弱</h2>
+<table class=''><thead><tr><th>行业</th><th>家数</th><th>红盘率</th></tr></thead><tbody><tr><td>光伏设备</td><td>67 只</td><td>100.00%</td></tr><tr><td>包装印刷</td><td>47 只</td><td>100.00%</td></tr><tr><td>专业服务</td><td>33 只</td><td>100.00%</td></tr><tr><td>风电设备</td><td>31 只</td><td>100.00%</td></tr><tr><td>橡胶</td><td>23 只</td><td>100.00%</td></tr><tr><td>煤炭开采</td><td>26 只</td><td>19.23%</td></tr><tr><td>油气开采Ⅱ</td><td>5 只</td><td>20.00%</td></tr><tr><td>银行Ⅱ</td><td>42 只</td><td>21.43%</td></tr><tr><td>铁路公路</td><td>33 只</td><td>33.33%</td></tr><tr><td>航运港口</td><td>35 只</td><td>34.29%</td></tr></tbody></table>
+<p style='font-size:13.5px'>前 5 强全部为 <b>100% 红盘</b>（光伏设备 67 只、包装印刷 47 只、专业服务 33 只、风电设备 31 只、橡胶 23 只）；后 5 弱集中在 <b>资源与金融/基建</b>：煤炭开采 19.2%（26 只）、油气开采 20.0%（5 只）、银行 21.4%（42 只）、铁路公路 33.3%（33 只）、航运港口 34.3%（35 只）。强势方向集中在设备/材料/电子链，弱势方向是低估值权重与周期资源，构成典型的“成长扩散、权重搭台不足”。</p>
+<div class='note'>行业分类为东方财富 f100 二级行业；仅列成分股 ≥5 只的行业参与排名；油气开采样本仅 5 只，代表性有限。</div></div>
+<div class='card'><h2>六、资金面</h2>
+<table class=''><thead><tr><th>项目</th><th>数值</th><th>来源 / 备注</th></tr></thead><tbody><tr><td>两市主力净流入</td><td>+85.39 亿</td><td>东财指数资金流（沪+深）</td></tr><tr><td>超大单 / 大单</td><td>+85.15 亿 / +0.24 亿</td><td>同上</td></tr><tr><td>中单 / 小单</td><td>-168.10 亿 / +82.70 亿</td><td>同上</td></tr><tr><td>板块资金</td><td>暂未确认</td><td>东财板块资金流接口 502，不估算</td></tr><tr><td>北向资金</td><td>暂未确认</td><td>沪深港通自 2024-08 起不再逐日披露净买入</td></tr></tbody></table>
+<p style='font-size:13px;color:#555'>主力口径为东财“主力净流入”（超大单+大单）。今日主力净流入与超大单同向、中单大幅流出，说明大资金集中买入而中等账户在普涨中兑现；板块级资金流未取到，不做推断。</p></div>
+<div class='card'><h2>七、情绪与集中度</h2>
+<table class=''><thead><tr><th>项目</th><th>数值</th><th>口径</th></tr></thead><tbody><tr><td>涨停 / 跌停</td><td>84 / 0 家</td><td>东财涨跌停池（含 ST；今日 ST 涨停 0 只）</td></tr><tr><td>一字板</td><td>7 只</td><td>首次封板 ≤09:30 且未开板（涨停池内）</td></tr><tr><td>连板（≥2 板）</td><td>21 家，最高 4 板</td><td>按涨停池 lbc 字段统计：首板 63 家</td></tr><tr><td>炸板</td><td>48 家，炸板率 36.4%</td><td>炸板÷(封住+炸板)</td></tr><tr><td>成交额集中度</td><td>Top10 占比 7.75%（Top50 19.11%）</td><td>分母 21188.8 亿（上涨+下跌成交额）</td></tr></tbody></table>
+<p style='font-size:13px;color:#555'>成交额前十：中际旭创（307.8 亿）、新易盛（217.3 亿）、长鑫科技（194.6 亿）、宁德时代（184.0 亿）、东山精密（159.7 亿）、阳光电源（130.5 亿）、中微公司（121.0 亿）、兆易创新（115.3 亿）、寒武纪（108.9 亿）、北方华创（104.0 亿）。</p></div>
+<div class='card'><h2>八、次日观察要点（客观变量，不构成买卖建议）</h2><ul>
+<li>宽度极值后的收敛：红盘率 87.37% 已处极高区，观察次日上涨家数能否维持 3000 家以上，或快速回落至 50% 附近。</li>
+<li>量能持续性：21188.8 亿为区间最高，观察能否连续维持 2 万亿以上；若缩量而宽度同步回落，普涨可能转为结构性行情。</li>
+<li>风格扩散方向：银行/煤炭/券商等权重是否止跌，决定上证与沪深300能否补涨；若权重继续走弱，需防指数与个股背离扩大。</li>
+<li>情绪高度：最高连板 4 板、连板 21 家、炸板率 36.4%，观察高位股是否出现断板扩散（赚钱效应拐点信号）。</li>
+<li>资金结构：超大单净流入能否延续，中单流出是否收窄；板块资金与北向数据缺失，暂不做资金面外推。</li>
+</ul></div>
+<div class='card'><h2>九、图表</h2><p class='note'>下图与本目录 PNG 为同一套几何渲染（内嵌 SVG，离线可打开）。</p><div class='chart'><svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1320" viewBox="0 0 1440 1320" font-family="Hiragino Sans GB, PingFang SC, Microsoft YaHei, sans-serif">
+<rect width="1440" height="1320" fill="#ffffff"/>
+<text x="44.0" y="40.0" font-size="25.0" fill="#222222" text-anchor="start" font-weight="700">2026-11-05 A股收盘复盘</text>
+<text x="44.0" y="64.8" font-size="11.0" fill="#7a7a7a" text-anchor="start">周四 · 收盘截面 · 有效样本 5572 只（沪深 5218 + 北交所 354，停牌 5 只已剔除）</text>
+<text x="44.0" y="84.8" font-size="11.0" fill="#222222" text-anchor="start">普涨·宽度极强　红盘率 87.37%　TRIN(成交额) 2.625（昨 1.014）　涨停 84 / 跌停 0　全A成交额 21188.8 亿</text>
+<rect x="44.0" y="94.0" width="262.0" height="96.0" fill="#faf7f2" rx="9.0"/>
+<rect x="44.0" y="94.0" width="4.0" height="96.0" fill="#d98a24" rx="2.0"/>
+<text x="58.0" y="114.0" font-size="10.0" fill="#7a7a7a" text-anchor="start">红盘率（上涨占比）</text>
+<text x="58.0" y="146.4" font-size="23.0" fill="#d98a24" text-anchor="start" font-weight="700">87.37%</text>
+<text x="58.0" y="173.2" font-size="9.0" fill="#5a5a5a" text-anchor="start">▲ 3.69pp｜昨 83.68%</text>
+<rect x="316.0" y="94.0" width="262.0" height="96.0" fill="#faf7f2" rx="9.0"/>
+<rect x="316.0" y="94.0" width="4.0" height="96.0" fill="#2b6cb0" rx="2.0"/>
+<text x="330.0" y="114.0" font-size="10.0" fill="#7a7a7a" text-anchor="start">TRIN（成交额口径）</text>
+<text x="330.0" y="146.4" font-size="23.0" fill="#2b6cb0" text-anchor="start" font-weight="700">2.625</text>
+<text x="330.0" y="173.2" font-size="9.0" fill="#5a5a5a" text-anchor="start">昨 1.014（▲ 1.611）</text>
+<rect x="588.0" y="94.0" width="262.0" height="96.0" fill="#faf7f2" rx="9.0"/>
+<rect x="588.0" y="94.0" width="4.0" height="96.0" fill="#222222" rx="2.0"/>
+<text x="602.0" y="114.0" font-size="10.0" fill="#7a7a7a" text-anchor="start">上涨 / 下跌（家）</text>
+<text x="602.0" y="146.4" font-size="23.0" fill="#222222" text-anchor="start" font-weight="700">4868 / 625</text>
+<text x="602.0" y="173.2" font-size="9.0" fill="#5a5a5a" text-anchor="start">平盘 79｜家数比 7.79</text>
+<rect x="860.0" y="94.0" width="262.0" height="96.0" fill="#faf7f2" rx="9.0"/>
+<rect x="860.0" y="94.0" width="4.0" height="96.0" fill="#222222" rx="2.0"/>
+<text x="874.0" y="114.0" font-size="10.0" fill="#7a7a7a" text-anchor="start">涨停 / 跌停（家）</text>
+<text x="874.0" y="146.4" font-size="23.0" fill="#222222" text-anchor="start" font-weight="700">84 / 0</text>
+<text x="874.0" y="173.2" font-size="9.0" fill="#5a5a5a" text-anchor="start">一字板 7｜炸板 48</text>
+<rect x="1132.0" y="94.0" width="262.0" height="96.0" fill="#faf7f2" rx="9.0"/>
+<rect x="1132.0" y="94.0" width="4.0" height="96.0" fill="#222222" rx="2.0"/>
+<text x="1146.0" y="114.0" font-size="10.0" fill="#7a7a7a" text-anchor="start">全A成交额（亿元）</text>
+<text x="1146.0" y="146.4" font-size="23.0" fill="#222222" text-anchor="start" font-weight="700">21188.8</text>
+<text x="1146.0" y="173.2" font-size="9.0" fill="#5a5a5a" text-anchor="start">昨 20376.9（▲ 811.9）</text>
+<rect x="44.0" y="206.0" width="656.0" height="336.0" fill="#fcfcfc" rx="10.0"/>
+<text x="60.0" y="229.6" font-size="14.5" fill="#222222" text-anchor="start" font-weight="700">指数表现：中证1000 / 北证50 领涨，沪深300、上证靠后</text>
+<text x="60.0" y="249.6" font-size="9.5" fill="#7a7a7a" text-anchor="start">红=上涨　绿=下跌　｜　成交额为指数口径（腾讯），与全A口径略有差异</text>
+<line x1="207.4" y1="268.0" x2="207.4" y2="511.0" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="207.4" y="264.0" font-size="8.5" fill="#7a7a7a" text-anchor="middle">0%</text>
+<line x1="321.0" y1="268.0" x2="321.0" y2="511.0" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="321.0" y="264.0" font-size="8.5" fill="#7a7a7a" text-anchor="middle">1%</text>
+<line x1="434.6" y1="268.0" x2="434.6" y2="511.0" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="434.6" y="264.0" font-size="8.5" fill="#7a7a7a" text-anchor="middle">2%</text>
+<text x="60.0" y="268.8" font-size="8.5" fill="#7a7a7a" text-anchor="start">指数</text>
+<text x="684.0" y="268.8" font-size="8.5" fill="#7a7a7a" text-anchor="end">成交额（亿）</text>
+<line x1="207.4" y1="272.0" x2="207.4" y2="294.0" stroke="#cdcdcd" stroke-width="1.0"/>
+<rect x="207.4" y="272.0" width="240.8" height="22.0" fill="#d0342c" rx="2.0"/>
+<text x="60.0" y="283.4" font-size="10.5" fill="#222222" text-anchor="start">中证1000</text>
+<text x="538.0" y="283.4" font-size="10.5" fill="#d0342c" text-anchor="end" font-weight="700">+2.12%</text>
+<text x="684.0" y="283.0" font-size="10.0" fill="#7a7a7a" text-anchor="end">4197</text>
+<line x1="207.4" y1="307.0" x2="207.4" y2="329.0" stroke="#cdcdcd" stroke-width="1.0"/>
+<rect x="207.4" y="307.0" width="203.3" height="22.0" fill="#d0342c" rx="2.0"/>
+<text x="60.0" y="318.4" font-size="10.5" fill="#222222" text-anchor="start">北证50</text>
+<text x="538.0" y="318.4" font-size="10.5" fill="#d0342c" text-anchor="end" font-weight="700">+1.79%</text>
+<text x="684.0" y="318.0" font-size="10.0" fill="#7a7a7a" text-anchor="end">174</text>
+<line x1="207.4" y1="342.0" x2="207.4" y2="364.0" stroke="#cdcdcd" stroke-width="1.0"/>
+<rect x="207.4" y="342.0" width="190.8" height="22.0" fill="#d0342c" rx="2.0"/>
+<text x="60.0" y="353.4" font-size="10.5" fill="#222222" text-anchor="start">科创50</text>
+<text x="538.0" y="353.4" font-size="10.5" fill="#d0342c" text-anchor="end" font-weight="700">+1.68%</text>
+<text x="684.0" y="353.0" font-size="10.0" fill="#7a7a7a" text-anchor="end">1173</text>
+<line x1="207.4" y1="377.0" x2="207.4" y2="399.0" stroke="#cdcdcd" stroke-width="1.0"/>
+<rect x="207.4" y="377.0" width="135.1" height="22.0" fill="#d0342c" rx="2.0"/>
+<text x="60.0" y="388.4" font-size="10.5" fill="#222222" text-anchor="start">深证成指</text>
+<text x="538.0" y="388.4" font-size="10.5" fill="#d0342c" text-anchor="end" font-weight="700">+1.19%</text>
+<text x="684.0" y="388.0" font-size="10.0" fill="#7a7a7a" text-anchor="end">11382</text>
+<line x1="207.4" y1="412.0" x2="207.4" y2="434.0" stroke="#cdcdcd" stroke-width="1.0"/>
+<rect x="207.4" y="412.0" width="98.8" height="22.0" fill="#d0342c" rx="2.0"/>
+<text x="60.0" y="423.4" font-size="10.5" fill="#222222" text-anchor="start">创业板指</text>
+<text x="538.0" y="423.4" font-size="10.5" fill="#d0342c" text-anchor="end" font-weight="700">+0.87%</text>
+<text x="684.0" y="423.0" font-size="10.0" fill="#7a7a7a" text-anchor="end">5761</text>
+<line x1="207.4" y1="447.0" x2="207.4" y2="469.0" stroke="#cdcdcd" stroke-width="1.0"/>
+<rect x="207.4" y="447.0" width="32.9" height="22.0" fill="#d0342c" rx="2.0"/>
+<text x="60.0" y="458.4" font-size="10.5" fill="#222222" text-anchor="start">沪深300</text>
+<text x="538.0" y="458.4" font-size="10.5" fill="#d0342c" text-anchor="end" font-weight="700">+0.29%</text>
+<text x="684.0" y="458.0" font-size="10.0" fill="#7a7a7a" text-anchor="end">6221</text>
+<line x1="207.4" y1="482.0" x2="207.4" y2="504.0" stroke="#cdcdcd" stroke-width="1.0"/>
+<rect x="207.4" y="482.0" width="11.4" height="22.0" fill="#d0342c" rx="2.0"/>
+<text x="60.0" y="493.4" font-size="10.5" fill="#222222" text-anchor="start">上证指数</text>
+<text x="538.0" y="493.4" font-size="10.5" fill="#d0342c" text-anchor="end" font-weight="700">+0.10%</text>
+<text x="684.0" y="493.0" font-size="10.0" fill="#7a7a7a" text-anchor="end">9797</text>
+<rect x="712.0" y="206.0" width="684.0" height="336.0" fill="#fcfcfc" rx="10.0"/>
+<text x="728.0" y="229.6" font-size="14.5" fill="#222222" text-anchor="start" font-weight="700">涨跌幅分布：0~3% 单区间占 56.6%</text>
+<text x="728.0" y="249.6" font-size="9.5" fill="#7a7a7a" text-anchor="start">红=上涨区间　绿=下跌区间　灰=平盘　｜　有效样本 5572 只</text>
+<line x1="758.0" y1="480.0" x2="1368.0" y2="480.0" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="752.0" y="477.0" font-size="8.5" fill="#7a7a7a" text-anchor="end">0</text>
+<line x1="758.0" y1="431.5" x2="1368.0" y2="431.5" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="752.0" y="428.5" font-size="8.5" fill="#7a7a7a" text-anchor="end">800</text>
+<line x1="758.0" y1="383.0" x2="1368.0" y2="383.0" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="752.0" y="380.0" font-size="8.5" fill="#7a7a7a" text-anchor="end">1600</text>
+<line x1="758.0" y1="334.5" x2="1368.0" y2="334.5" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="752.0" y="331.5" font-size="8.5" fill="#7a7a7a" text-anchor="end">2400</text>
+<line x1="758.0" y1="286.0" x2="1368.0" y2="286.0" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="752.0" y="283.0" font-size="8.5" fill="#7a7a7a" text-anchor="end">3200</text>
+<rect x="773.6" y="479.0" width="36.6" height="1.0" fill="#1ba784" rx="2.0"/>
+<text x="791.9" y="494.8" font-size="8.5" fill="#222222" text-anchor="middle">≤-7%</text>
+<text x="791.9" y="507.2" font-size="7.8" fill="#7a7a7a" text-anchor="middle">0.3%</text>
+<rect x="841.4" y="478.4" width="36.6" height="1.6" fill="#1ba784" rx="2.0"/>
+<text x="859.7" y="494.8" font-size="8.5" fill="#222222" text-anchor="middle">-7~-5</text>
+<text x="859.7" y="507.2" font-size="7.8" fill="#7a7a7a" text-anchor="middle">0.5%</text>
+<rect x="909.1" y="477.0" width="36.6" height="3.0" fill="#1ba784" rx="2.0"/>
+<text x="927.4" y="494.8" font-size="8.5" fill="#222222" text-anchor="middle">-5~-3</text>
+<text x="927.4" y="507.2" font-size="7.8" fill="#7a7a7a" text-anchor="middle">0.9%</text>
+<rect x="976.9" y="447.8" width="36.6" height="32.2" fill="#1ba784" rx="2.0"/>
+<text x="995.2" y="459.8" font-size="10.0" fill="#ffffff" text-anchor="middle" font-weight="700">531</text>
+<text x="995.2" y="494.8" font-size="8.5" fill="#222222" text-anchor="middle">-3~0</text>
+<text x="995.2" y="507.2" font-size="7.8" fill="#7a7a7a" text-anchor="middle">9.5%</text>
+<rect x="1044.7" y="475.2" width="36.6" height="4.8" fill="#9aa0a6" rx="2.0"/>
+<text x="1063.0" y="471.2" font-size="8.0" fill="#9aa0a6" text-anchor="middle">79</text>
+<text x="1063.0" y="494.8" font-size="8.5" fill="#222222" text-anchor="middle">平盘</text>
+<text x="1063.0" y="507.2" font-size="7.8" fill="#7a7a7a" text-anchor="middle">1.4%</text>
+<rect x="1112.5" y="288.7" width="36.6" height="191.3" fill="#d0342c" rx="2.0"/>
+<text x="1130.8" y="300.7" font-size="10.0" fill="#ffffff" text-anchor="middle" font-weight="700">3156</text>
+<text x="1130.8" y="494.8" font-size="8.5" fill="#222222" text-anchor="middle">0~3</text>
+<text x="1130.8" y="507.2" font-size="7.8" fill="#7a7a7a" text-anchor="middle">56.6%</text>
+<rect x="1180.3" y="412.1" width="36.6" height="67.9" fill="#d0342c" rx="2.0"/>
+<text x="1198.6" y="424.1" font-size="10.0" fill="#ffffff" text-anchor="middle" font-weight="700">1120</text>
+<text x="1198.6" y="494.8" font-size="8.5" fill="#222222" text-anchor="middle">3~5</text>
+<text x="1198.6" y="507.2" font-size="7.8" fill="#7a7a7a" text-anchor="middle">20.1%</text>
+<rect x="1248.0" y="460.1" width="36.6" height="19.9" fill="#d0342c" rx="2.0"/>
+<text x="1266.3" y="472.1" font-size="10.0" fill="#ffffff" text-anchor="middle" font-weight="700">328</text>
+<text x="1266.3" y="494.8" font-size="8.5" fill="#222222" text-anchor="middle">5~7</text>
+<text x="1266.3" y="507.2" font-size="7.8" fill="#7a7a7a" text-anchor="middle">5.9%</text>
+<rect x="1315.8" y="464.0" width="36.6" height="16.0" fill="#d0342c" rx="2.0"/>
+<text x="1334.1" y="460.0" font-size="8.0" fill="#d0342c" text-anchor="middle">264</text>
+<text x="1334.1" y="494.8" font-size="8.5" fill="#222222" text-anchor="middle">≥7%</text>
+<text x="1334.1" y="507.2" font-size="7.8" fill="#7a7a7a" text-anchor="middle">4.7%</text>
+<rect x="44.0" y="556.0" width="656.0" height="300.0" fill="#fcfcfc" rx="10.0"/>
+<text x="60.0" y="579.6" font-size="14.5" fill="#222222" text-anchor="start" font-weight="700">行业宽度：成长制造全面红盘，资源金融逆势走弱</text>
+<text x="60.0" y="599.6" font-size="9.5" fill="#7a7a7a" text-anchor="start">东财二级行业　红盘率（%）　括号为行业家数　｜　仅列 ≥5 只行业</text>
+<text x="140.0" y="626.1" font-size="9.5" fill="#222222" text-anchor="end">光伏设备</text>
+<rect x="148.0" y="618.0" width="372.0" height="16.6" fill="#d98a24" rx="2.0"/>
+<text x="526.0" y="624.9" font-size="8.8" fill="#d98a24" text-anchor="start">100.0%（67只）</text>
+<text x="140.0" y="648.7" font-size="9.5" fill="#222222" text-anchor="end">包装印刷</text>
+<rect x="148.0" y="640.6" width="372.0" height="16.6" fill="#d98a24" rx="2.0"/>
+<text x="526.0" y="647.5" font-size="8.8" fill="#d98a24" text-anchor="start">100.0%（47只）</text>
+<text x="140.0" y="671.3" font-size="9.5" fill="#222222" text-anchor="end">专业服务</text>
+<rect x="148.0" y="663.2" width="372.0" height="16.6" fill="#d98a24" rx="2.0"/>
+<text x="526.0" y="670.1" font-size="8.8" fill="#d98a24" text-anchor="start">100.0%（33只）</text>
+<text x="140.0" y="693.9" font-size="9.5" fill="#222222" text-anchor="end">风电设备</text>
+<rect x="148.0" y="685.8" width="372.0" height="16.6" fill="#d98a24" rx="2.0"/>
+<text x="526.0" y="692.7" font-size="8.8" fill="#d98a24" text-anchor="start">100.0%（31只）</text>
+<text x="140.0" y="716.5" font-size="9.5" fill="#222222" text-anchor="end">橡胶</text>
+<rect x="148.0" y="708.4" width="372.0" height="16.6" fill="#d98a24" rx="2.0"/>
+<text x="526.0" y="715.3" font-size="8.8" fill="#d98a24" text-anchor="start">100.0%（23只）</text>
+<line x1="60.0" y1="728.0" x2="684.0" y2="728.0" stroke="#e4e4e4" stroke-width="1.0"/>
+<text x="60.0" y="739.2" font-size="9.0" fill="#74808e" text-anchor="start">后5弱</text>
+<text x="140.0" y="739.1" font-size="9.5" fill="#222222" text-anchor="end">煤炭开采</text>
+<rect x="148.0" y="731.0" width="71.5" height="16.6" fill="#74808e" rx="2.0"/>
+<text x="225.5" y="737.9" font-size="8.8" fill="#74808e" text-anchor="start">19.2%（26只）</text>
+<text x="140.0" y="761.7" font-size="9.5" fill="#222222" text-anchor="end">油气开采Ⅱ</text>
+<rect x="148.0" y="753.6" width="74.4" height="16.6" fill="#74808e" rx="2.0"/>
+<text x="228.4" y="760.5" font-size="8.8" fill="#74808e" text-anchor="start">20.0%（5只）</text>
+<text x="140.0" y="784.3" font-size="9.5" fill="#222222" text-anchor="end">银行Ⅱ</text>
+<rect x="148.0" y="776.2" width="79.7" height="16.6" fill="#74808e" rx="2.0"/>
+<text x="233.7" y="783.1" font-size="8.8" fill="#74808e" text-anchor="start">21.4%（42只）</text>
+<text x="140.0" y="806.9" font-size="9.5" fill="#222222" text-anchor="end">铁路公路</text>
+<rect x="148.0" y="798.8" width="124.0" height="16.6" fill="#74808e" rx="2.0"/>
+<text x="278.0" y="805.7" font-size="8.8" fill="#74808e" text-anchor="start">33.3%（33只）</text>
+<text x="140.0" y="829.5" font-size="9.5" fill="#222222" text-anchor="end">航运港口</text>
+<rect x="148.0" y="821.4" width="127.5" height="16.6" fill="#74808e" rx="2.0"/>
+<text x="281.5" y="828.3" font-size="8.8" fill="#74808e" text-anchor="start">34.3%（35只）</text>
+<rect x="712.0" y="556.0" width="684.0" height="300.0" fill="#fcfcfc" rx="10.0"/>
+<text x="728.0" y="579.6" font-size="14.5" fill="#222222" text-anchor="start" font-weight="700">量能：21188.8 亿，较昨日 +4.0%、较近6日均值 +22.4%</text>
+<text x="728.0" y="599.6" font-size="9.5" fill="#7a7a7a" text-anchor="start">单位：亿元　｜　前6日为历史库成交额，今日为收盘实算　｜　虚线=近6日均值 17307 亿</text>
+<line x1="770.0" y1="792.0" x2="1364.0" y2="792.0" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="764.0" y="789.0" font-size="8.5" fill="#7a7a7a" text-anchor="end">0</text>
+<line x1="770.0" y1="756.8" x2="1364.0" y2="756.8" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="764.0" y="753.8" font-size="8.5" fill="#7a7a7a" text-anchor="end">5000</text>
+<line x1="770.0" y1="721.6" x2="1364.0" y2="721.6" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="764.0" y="718.6" font-size="8.5" fill="#7a7a7a" text-anchor="end">10000</text>
+<line x1="770.0" y1="686.3" x2="1364.0" y2="686.3" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="764.0" y="683.3" font-size="8.5" fill="#7a7a7a" text-anchor="end">15000</text>
+<line x1="770.0" y1="651.1" x2="1364.0" y2="651.1" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="764.0" y="648.1" font-size="8.5" fill="#7a7a7a" text-anchor="end">20000</text>
+<rect x="791.2" y="677.3" width="42.4" height="114.7" fill="#d98a24" rx="2.0"/>
+<text x="812.4" y="694.0" font-size="8.4" fill="#ffffff" text-anchor="middle">16284</text>
+<text x="812.4" y="806.8" font-size="8.5" fill="#7a7a7a" text-anchor="middle">10-28</text>
+<rect x="876.1" y="682.4" width="42.4" height="109.6" fill="#d98a24" rx="2.0"/>
+<text x="897.3" y="699.1" font-size="8.4" fill="#ffffff" text-anchor="middle">15565</text>
+<text x="897.3" y="806.8" font-size="8.5" fill="#7a7a7a" text-anchor="middle">10-29</text>
+<rect x="960.9" y="674.1" width="42.4" height="117.9" fill="#d98a24" rx="2.0"/>
+<text x="982.1" y="690.8" font-size="8.4" fill="#ffffff" text-anchor="middle">16744</text>
+<text x="982.1" y="806.8" font-size="8.5" fill="#7a7a7a" text-anchor="middle">10-30</text>
+<rect x="1045.8" y="666.4" width="42.4" height="125.6" fill="#d98a24" rx="2.0"/>
+<text x="1067.0" y="683.1" font-size="8.4" fill="#ffffff" text-anchor="middle">17837</text>
+<text x="1067.0" y="806.8" font-size="8.5" fill="#7a7a7a" text-anchor="middle">11-02</text>
+<rect x="1130.6" y="672.0" width="42.4" height="120.0" fill="#d98a24" rx="2.0"/>
+<text x="1151.9" y="688.7" font-size="8.4" fill="#ffffff" text-anchor="middle">17034</text>
+<text x="1151.9" y="806.8" font-size="8.5" fill="#7a7a7a" text-anchor="middle">11-03</text>
+<rect x="1215.5" y="648.5" width="42.4" height="143.5" fill="#d98a24" rx="2.0"/>
+<text x="1236.7" y="665.2" font-size="8.4" fill="#ffffff" text-anchor="middle">20376</text>
+<text x="1236.7" y="806.8" font-size="8.5" fill="#7a7a7a" text-anchor="middle">11-04</text>
+<rect x="1300.4" y="642.8" width="42.4" height="149.2" fill="#c6761e" rx="2.0"/>
+<text x="1321.6" y="659.5" font-size="8.4" fill="#ffffff" text-anchor="middle" font-weight="700">21188</text>
+<text x="1321.6" y="806.8" font-size="8.5" fill="#222222" text-anchor="middle">11-05</text>
+<line x1="770.0" y1="670.1" x2="1364.0" y2="670.1" stroke="#2b6cb0" stroke-width="1.0" stroke-dasharray="6 4"/>
+<rect x="44.0" y="870.0" width="856.0" height="328.0" fill="#fcfcfc" rx="10.0"/>
+<text x="60.0" y="893.6" font-size="14.5" fill="#222222" text-anchor="start" font-weight="700">近11个交易日：红盘率（柱）与 TRIN 成交额口径（线）</text>
+<rect x="564.0" y="884.0" width="11.0" height="11.0" fill="#d98a24" rx="2.0"/>
+<text x="581.0" y="889.2" font-size="9.0" fill="#555555" text-anchor="start">红盘率（左轴）</text>
+<line x1="692.0" y1="890.0" x2="710.0" y2="890.0" stroke="#2b6cb0" stroke-width="2.0"/>
+<text x="716.0" y="889.2" font-size="9.0" fill="#555555" text-anchor="start">TRIN（右轴）</text>
+<line x1="96.0" y1="1144.0" x2="848.0" y2="1144.0" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="90.0" y="1141.0" font-size="8.0" fill="#d98a24" text-anchor="end">0%</text>
+<line x1="96.0" y1="1092.0" x2="848.0" y2="1092.0" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="90.0" y="1089.0" font-size="8.0" fill="#d98a24" text-anchor="end">25%</text>
+<line x1="96.0" y1="1040.0" x2="848.0" y2="1040.0" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="90.0" y="1037.0" font-size="8.0" fill="#d98a24" text-anchor="end">50%</text>
+<line x1="96.0" y1="988.0" x2="848.0" y2="988.0" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="90.0" y="985.0" font-size="8.0" fill="#d98a24" text-anchor="end">75%</text>
+<line x1="96.0" y1="936.0" x2="848.0" y2="936.0" stroke="#eeeeee" stroke-width="1.0"/>
+<text x="90.0" y="933.0" font-size="8.0" fill="#d98a24" text-anchor="end">100%</text>
+<text x="854.0" y="1074.2" font-size="7.5" fill="#2b6cb0" text-anchor="start">1</text>
+<text x="854.0" y="1005.6" font-size="7.5" fill="#2b6cb0" text-anchor="start">2</text>
+<text x="854.0" y="937.0" font-size="7.5" fill="#2b6cb0" text-anchor="start">3</text>
+<rect x="115.1" y="1124.0" width="30.1" height="20.0" fill="#d98a24" rx="2.0"/>
+<text x="130.2" y="1159.4" font-size="8.0" fill="#7a7a7a" text-anchor="middle">10-22</text>
+<rect x="183.5" y="975.1" width="30.1" height="168.9" fill="#d98a24" rx="2.0"/>
+<text x="198.5" y="971.1" font-size="8.2" fill="#96641e" text-anchor="middle">81</text>
+<text x="198.5" y="1159.4" font-size="8.0" fill="#7a7a7a" text-anchor="middle">10-23</text>
+<rect x="251.9" y="1060.0" width="30.1" height="84.0" fill="#d98a24" rx="2.0"/>
+<text x="266.9" y="1056.0" font-size="8.2" fill="#96641e" text-anchor="middle">40</text>
+<text x="266.9" y="1159.4" font-size="8.0" fill="#7a7a7a" text-anchor="middle">10-26</text>
+<rect x="320.2" y="1121.5" width="30.1" height="22.5" fill="#d98a24" rx="2.0"/>
+<text x="335.3" y="1159.4" font-size="8.0" fill="#7a7a7a" text-anchor="middle">10-27</text>
+<rect x="388.6" y="988.9" width="30.1" height="155.1" fill="#d98a24" rx="2.0"/>
+<text x="403.6" y="984.9" font-size="8.2" fill="#96641e" text-anchor="middle">75</text>
+<text x="403.6" y="1159.4" font-size="8.0" fill="#7a7a7a" text-anchor="middle">10-28</text>
+<rect x="457.0" y="1114.9" width="30.1" height="29.1" fill="#d98a24" rx="2.0"/>
+<text x="472.0" y="1159.4" font-size="8.0" fill="#7a7a7a" text-anchor="middle">10-29</text>
+<rect x="525.3" y="1110.7" width="30.1" height="33.3" fill="#d98a24" rx="2.0"/>
+<text x="540.4" y="1106.7" font-size="8.2" fill="#96641e" text-anchor="middle">16</text>
+<text x="540.4" y="1159.4" font-size="8.0" fill="#7a7a7a" text-anchor="middle">10-30</text>
+<rect x="593.7" y="969.4" width="30.1" height="174.6" fill="#d98a24" rx="2.0"/>
+<text x="608.7" y="965.4" font-size="8.2" fill="#96641e" text-anchor="middle">84</text>
+<text x="608.7" y="1159.4" font-size="8.0" fill="#7a7a7a" text-anchor="middle">11-02</text>
+<rect x="662.1" y="1065.4" width="30.1" height="78.6" fill="#d98a24" rx="2.0"/>
+<text x="677.1" y="1061.4" font-size="8.2" fill="#96641e" text-anchor="middle">38</text>
+<text x="677.1" y="1159.4" font-size="8.0" fill="#7a7a7a" text-anchor="middle">11-03</text>
+<rect x="730.4" y="969.9" width="30.1" height="174.1" fill="#d98a24" rx="2.0"/>
+<text x="745.5" y="965.9" font-size="8.2" fill="#96641e" text-anchor="middle">84</text>
+<text x="745.5" y="1159.4" font-size="8.0" fill="#7a7a7a" text-anchor="middle">11-04</text>
+<rect x="798.8" y="962.3" width="30.1" height="181.7" fill="#c6761e" rx="2.0"/>
+<text x="813.8" y="1014.3" font-size="10.0" fill="#ffffff" text-anchor="middle" font-weight="700">87.4</text>
+<text x="813.8" y="1159.4" font-size="8.0" fill="#222222" text-anchor="middle" font-weight="700">11-05</text>
+<circle cx="130.2" cy="1106.6" r="3.4" fill="#2b6cb0"/>
+<circle cx="198.5" cy="1068.9" r="3.4" fill="#2b6cb0"/>
+<polyline points="130.2,1106.6 198.5,1068.9" fill="none" stroke="#2b6cb0" stroke-width="1.8"/>
+<circle cx="335.3" cy="1114.3" r="3.4" fill="#2b6cb0"/>
+<circle cx="403.6" cy="1084.2" r="3.4" fill="#2b6cb0"/>
+<circle cx="472.0" cy="1110.3" r="3.4" fill="#2b6cb0"/>
+<circle cx="540.4" cy="1100.8" r="3.4" fill="#2b6cb0"/>
+<circle cx="608.7" cy="1000.8" r="3.4" fill="#2b6cb0"/>
+<circle cx="677.1" cy="1075.3" r="3.4" fill="#2b6cb0"/>
+<circle cx="745.5" cy="1076.2" r="3.4" fill="#2b6cb0"/>
+<circle cx="813.8" cy="965.7" r="3.4" fill="#2b6cb0"/>
+<polyline points="335.3,1114.3 403.6,1084.2 472.0,1110.3 540.4,1100.8 608.7,1000.8 677.1,1075.3 745.5,1076.2 813.8,965.7" fill="none" stroke="#2b6cb0" stroke-width="1.8"/>
+<circle cx="813.8" cy="965.7" r="5.0" fill="#2b6cb0"/>
+<text x="813.8" y="953.7" font-size="10.5" fill="#2b6cb0" text-anchor="middle" font-weight="700">2.62</text>
+<rect x="912.0" y="870.0" width="484.0" height="328.0" fill="#fcfcfc" rx="10.0"/>
+<text x="928.0" y="893.6" font-size="14.5" fill="#222222" text-anchor="start" font-weight="700">资金面与情绪</text>
+<text x="928.0" y="921.7" font-size="9.6" fill="#2b6cb0" text-anchor="start" font-weight="700">两市主力净流入  +85.39 亿</text>
+<text x="928.0" y="942.7" font-size="9.6" fill="#7a7a7a" text-anchor="start">沪 +39.22 亿 ｜ 深 +46.17 亿</text>
+<text x="928.0" y="963.7" font-size="9.6" fill="#222222" text-anchor="start">超大单 +85.15 亿 ｜ 大单 +0.24 亿</text>
+<text x="928.0" y="984.7" font-size="9.6" fill="#222222" text-anchor="start">中单 -168.10 亿 ｜ 小单 +82.70 亿</text>
+<text x="928.0" y="1005.7" font-size="9.6" fill="#7a7a7a" text-anchor="start">板块资金：暂未确认（接口 502）</text>
+<text x="928.0" y="1026.7" font-size="9.6" fill="#7a7a7a" text-anchor="start">北向：暂未确认（不再逐日披露）</text>
+<text x="928.0" y="1047.7" font-size="9.6" fill="#222222" text-anchor="start" font-weight="700">连板 21 家（≥2板），最高 4 板</text>
+<text x="928.0" y="1068.7" font-size="9.6" fill="#222222" text-anchor="start">首板 63 家 ｜ 一字板 7 只</text>
+<text x="928.0" y="1089.7" font-size="9.6" fill="#222222" text-anchor="start">炸板 48 家，炸板率 36.4%</text>
+<text x="928.0" y="1110.7" font-size="9.6" fill="#2b6cb0" text-anchor="start" font-weight="700">Top10 成交额占比 7.75%</text>
+<text x="928.0" y="1131.7" font-size="9.6" fill="#7a7a7a" text-anchor="start">分母 21188.8 亿（上涨+下跌成交额）</text>
+<text x="928.0" y="1152.7" font-size="9.6" fill="#7a7a7a" text-anchor="start">前三：中际旭创、新易盛、长鑫科技</text>
+<text x="44.0" y="1219.2" font-size="9.0" fill="#808080" text-anchor="start">口径：红盘率=上涨÷(上涨+下跌+平盘)；TRIN(额)=(涨/跌家数)÷(涨/跌成交额)，平盘不计入分母；分布区间为半开区间。</text>
+<text x="44.0" y="1235.2" font-size="9.0" fill="#808080" text-anchor="start">成交额 21188.8 亿为上涨+下跌股成交额（平盘股另 158.9 亿未计入）；集中度分母同此口径。</text>
+<text x="44.0" y="1251.2" font-size="9.0" fill="#808080" text-anchor="start">数据：新浪全A快照 16:15:36（收盘）｜宽度/行业 16:55 缓存｜东财涨跌停·炸板池 2026-11-05 17:16:40｜东财指数资金流 2026-11-05 17:16:41｜腾讯指数｜前值 breadth_history.json。</text>
+<text x="44.0" y="1267.2" font-size="9.0" fill="#808080" text-anchor="start">暂未确认：板块资金流（东财接口 502）；北向逐日净买入（沪深港通自 2024-08 起停止披露）。</text>
+<text x="44.0" y="1283.2" font-size="9.0" fill="#808080" text-anchor="start">本图仅用于市场观察与信息整理，不构成投资建议。</text>
+</svg></div></div>
+<div class='card'><h2>十、口径与数据来源</h2>
+<table class=''><thead><tr><th>指标</th><th>接口</th><th>取数时间</th><th>参数 / 样本</th></tr></thead><tbody><tr><td>全A快照</td><td>新浪 Market_Center.getHQNodeData</td><td>2026-11-05 16:15:36</td><td>node=hs_a, num=100, page=1..56｜5577 只（含北交所）</td></tr><tr><td>涨停池（东财）</td><td>push2ex.eastmoney.com/getTopicZTPool</td><td>2026-11-05 16:55:11</td><td>date=20261105, pagesize=1000｜84 家</td></tr><tr><td>跌停池（东财）</td><td>push2ex.eastmoney.com/getTopicDTPool</td><td>2026-11-05 16:55:11</td><td>date=20261105, pagesize=1000｜0 家</td></tr><tr><td>前值（2026-11-04）</td><td>breadth_history.json</td><td>历史留存</td><td>键 2026-11-04｜5577 只</td></tr><tr><td>宽基指数</td><td>腾讯行情 qt.gtimg.cn</td><td>2026-11-05 16:55:12</td><td>sh000001,sz399001,sz399006,sh000688,sh000852,sh000300,bj899050</td></tr><tr><td>行业宽度</td><td>东方财富个股行业字段 f100（ulist.np 批量）</td><td>2026-11-05 16:55:12</td><td>secids=分批 120 只，fields=f12,f14,f100｜5577 只个股 → 123 个东财行业（每行业≥5只参与排名）</td></tr><tr><td>涨停池 / 炸板池</td><td>push2ex.eastmoney.com（ZT/ZB）</td><td>2026-11-05 17:16:40</td><td>date=20261105｜涨停 84 家 / 炸板 48 家</td></tr><tr><td>指数资金流</td><td>push2.eastmoney.com fflow/daykline</td><td>2026-11-05 17:16:41</td><td>secid=1.000001 / 0.399001｜主力净流入 +85.39 亿</td></tr></tbody></table>
+<div class='note'>红盘率=上涨÷(上涨+下跌+平盘)；TRIN(额)=(上涨家数÷下跌家数)÷(上涨股成交额÷下跌股成交额)，平盘不计入分母；TRIN(量)仅作副标注。全部指标由脚本实算，缺失项标“暂未确认”，未插值、未估算。</div>
+<p style='font-size:12px;color:#999;margin-top:10px'>本报告仅用于市场观察与信息整理，不构成投资建议。</p></div>
+</div></body></html>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" font-family="Helvetica,Arial,sans-serif">
+<rect width="1000" height="280" fill="#ffffff"/>
+<line x1="64" y1="216.0" x2="940" y2="216.0" stroke="#eee" stroke-width="1"/>
+<text x="56" y="220.0" font-size="11" fill="#888" text-anchor="end">0.0%</text>
+<line x1="64" y1="168.5" x2="940" y2="168.5" stroke="#eee" stroke-width="1"/>
+<text x="56" y="172.5" font-size="11" fill="#888" text-anchor="end">0.6%</text>
+<line x1="64" y1="121.0" x2="940" y2="121.0" stroke="#eee" stroke-width="1"/>
+<text x="56" y="125.0" font-size="11" fill="#888" text-anchor="end">1.2%</text>
+<line x1="64" y1="73.5" x2="940" y2="73.5" stroke="#eee" stroke-width="1"/>
+<text x="56" y="77.5" font-size="11" fill="#888" text-anchor="end">1.8%</text>
+<line x1="64" y1="26.0" x2="940" y2="26.0" stroke="#eee" stroke-width="1"/>
+<text x="56" y="30.0" font-size="11" fill="#888" text-anchor="end">2.4%</text>
+<text x="64" y="18" font-size="12" fill="#555">头部沪深300ETF市值占沪深300流通市值比例（近一年）</text>
+<text x="940" y="18" font-size="11" fill="#888" text-anchor="end">* 为估算锚点（分母按指数折算）</text>
+<polyline points="137.0,52.1 283.0,53.7 429.0,139.2 575.0,185.9 721.0,181.2 867.0,159.0" fill="none" stroke="#e8890c" stroke-width="2.4"/>
+<circle cx="137.0" cy="52.1" r="4.2" fill="#ffffff" stroke="#e8890c" stroke-width="1.6"/>
+<text x="112.4" y="42.1" font-size="13" font-weight="700" fill="#b35c00">2.07%*</text>
+<text x="137.0" y="236" font-size="11" fill="#888" text-anchor="middle">25-09</text>
+<circle cx="283.0" cy="53.7" r="4.2" fill="#ffffff" stroke="#e8890c" stroke-width="1.6"/>
+<text x="258.4" y="43.7" font-size="13" font-weight="700" fill="#b35c00">2.05%*</text>
+<text x="283.0" y="236" font-size="11" fill="#888" text-anchor="middle">25-12</text>
+<circle cx="429.0" cy="139.2" r="4.2" fill="#ffffff" stroke="#e8890c" stroke-width="1.6"/>
+<text x="404.4" y="129.2" font-size="13" font-weight="700" fill="#b35c00">0.97%*</text>
+<text x="429.0" y="236" font-size="11" fill="#888" text-anchor="middle">26-03</text>
+<circle cx="575.0" cy="185.9" r="4.2" fill="#ffffff" stroke="#e8890c" stroke-width="1.6"/>
+<text x="550.4" y="175.9" font-size="13" font-weight="700" fill="#b35c00">0.38%*</text>
+<text x="575.0" y="236" font-size="11" fill="#888" text-anchor="middle">26-06</text>
+<circle cx="721.0" cy="181.2" r="4.2" fill="#ffffff" stroke="#e8890c" stroke-width="1.6"/>
+<text x="696.4" y="171.2" font-size="13" font-weight="700" fill="#b35c00">0.44%*</text>
+<text x="721.0" y="236" font-size="11" fill="#888" text-anchor="middle">26-09</text>
+<circle cx="867.0" cy="159.0" r="4.2" fill="#e8890c" stroke="#e8890c" stroke-width="1.6"/>
+<text x="846.5" y="149.0" font-size="13" font-weight="700" fill="#b35c00">0.72%</text>
+<text x="867.0" y="236" font-size="11" fill="#888" text-anchor="middle">26-10</text>
+<text x="64" y="272" font-size="11" fill="#b35c00">头部300ETF市值/沪深300流通市值(%)</text>
+</svg>
